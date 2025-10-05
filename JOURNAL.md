@@ -18,3 +18,15 @@ The first three-ish hours were researching which motors to use and how to build 
 ![Screenshot 2025-10-04 145519.png](https://blueprint.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzQ4LCJwdXIiOiJibG9iX2lkIn19--3644009d2fa7f675f13f882fa6421bf1642d5abb/Screenshot%202025-10-04%20145519.png)
   
 
+## 10/5/2025 - Finished making the mount  
+
+Ok, so I finally finished the mount, and it took a lot longer than I thought it would.
+
+There were a lot of issues regarding the pulley system, so I decided that it was best to just ditch the pulleys at the base and switch to gears. The reasoning behind this is that the gears align much more easily, and the distance between the base and the motors is minor. 
+
+Another issue I ran into was how to package the motors properly. In the photos below, the motors are packaged nicelyish, but without mounts. I'll get the mounts created soon, as it isn't too hard. 
+
+![Screenshot 2025-10-04 210523.png](https://blueprint.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDU0LCJwdXIiOiJibG9iX2lkIn19--5f4d03657776b6b27c46c72e61f15967beef2c9d/Screenshot%202025-10-04%20210523.png)
+![Screenshot 2025-10-04 210444.png](https://blueprint.hackclub.com/user-attachments/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDU1LCJwdXIiOiJibG9iX2lkIn19--f0ae28d3710a3f3e2849447a78fe225a69147333/Screenshot%202025-10-04%20210444.png)
+Anyway, I'll get to designing the PCB and choosing the microcontroller now.   
+
